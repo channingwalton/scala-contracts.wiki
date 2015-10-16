@@ -1,6 +1,6 @@
 The classes as they looked before Interest Rate Model refactoring.
 
-To create the diagram, the [[gliffy|https://www.gliffy.com]] editor was used. 
+[[gliffy|https://www.gliffy.com]] editor was used to create UML Scala diagrams. 
 
 To navigate around the diagram either use gliffy viewer:
 [[https://www.gliffy.com/go/publish/8058067]]
