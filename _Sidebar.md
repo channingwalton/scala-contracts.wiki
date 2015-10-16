@@ -1,3 +1,3 @@
 **Intro**
-* [[Scala Contracts]]
+* [[Scala Contracts Project]]
 * [[UML Diagrams]]
