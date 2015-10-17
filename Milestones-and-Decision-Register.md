@@ -23,11 +23,12 @@ The unit test package implements a number of  models, using same core DSL:
 2. LatticeModelsFE1Model, Martin Haugh's FE course at Columbia University;
 3. EmployeeStockOptionModel, as per Antony Banks articles.
 
-There is a known issue with stock modelling. It is currently non-currency and non-date aware.
-
-There is now Valuator object that effectively exposes pre-canned models, including options. It is an
+| Decision    | Issue       | Comment |
+|----|-----|------|
+|There is a known issue with stock modelling. It is currently non-currency and non-date aware.|[Created](https://github.com/channingwalton/scala-contracts/issues/11)| |
+|There is now Valuator object that effectively exposes pre-canned models, including options. It is an
 excellent interface for client apps. I plan to use it for M3 phase, but it is also good for a command-line utility.
-Therefore, a question is: do we want a command line utility, that lets to interact with the scala-contracts project?
+Therefore, a question is: do we want a command line utility, that lets to interact with the scala-contracts project?| |
 
 The M3 Theme, as per previous mail is to upgrade GUI to support valuation of the options. With it we would get 
 ourselves to the level of online option calculators like 
