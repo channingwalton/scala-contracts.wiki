@@ -9,7 +9,8 @@
 **M3** [In progress 80%] Theme: Usability; add GUI for interaction with existing contracts, add an ability to create new contract definitions; provide tracing on a client side; provide 
 persistence services for storing an interim work.
 
-**M4** [Planned] Grok lattice machinery and re-instate Currency and Date support; Documentation for using Models, and lattice 'algebra'; 
+**M4** [Planned] Grok lattice machinery and re-instate Currency and Date support; Documentation for using Models, and lattice 'algebra'
+
 **M5** [Planned] let users use Web GUI to enter contract definitions and execute them [user-defined contracts] using scala interpreter interface.
 
 
