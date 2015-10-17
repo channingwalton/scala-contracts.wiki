@@ -1,6 +1,6 @@
 **Intro**
 * [[Scala Contracts Project|Home]]
-* [[Current State and Milestones]]
+* [[Milestones and Current State]]
 * [[Deployment Diagram]]
 * [[Class Diagram]]
 * [[Interest Rate Refactoring]]
